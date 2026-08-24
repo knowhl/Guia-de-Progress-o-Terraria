@@ -598,13 +598,6 @@ footer p {
 }
 
 
-footer span {
-    color: #536455;
-
-    font-size: 13px;
-}
-
-
 @media (max-width: 900px) {
 
     .class-card {
