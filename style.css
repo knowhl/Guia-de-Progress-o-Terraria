@@ -272,6 +272,7 @@ body {
     transition:
         transform 0.3s ease,
         border-color 0.3s ease;
+    border-radius: 10px;
 }
 
 
@@ -405,14 +406,14 @@ body {
     background:
         linear-gradient(
             135deg,
-            #5b236d,
-            #a94ca4 50%,
-            #271133
+            #23446d,
+            #4c9aa9 50%,
+            #111333
         );
 }
 
 .summoner .class-icon {
-    color: #f09eff;
+    color: #9ef7ff;
 }
 
 .class-content {
